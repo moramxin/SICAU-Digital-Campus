@@ -1,0 +1,39 @@
+{
+  "name": "Hexagonal Concrete Paving",
+  "page": "https://polyhaven.com/a/hexagonal_concrete_paving",
+  "authors": {
+    "Stephan Seeliger": "All"
+  },
+  "dimensions": [
+    1600.0003814697266,
+    1600.0001430511475
+  ],
+  "license": "CC0",
+  "files": {
+    "hexagonal_concrete_paving_Diffuse.jpg": {
+      "size": 4439098,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hexagonal_concrete_paving/hexagonal_concrete_paving_diff_2k.jpg",
+      "md5": "5f56a19bd124d245652a1ad15096f72f"
+    },
+    "hexagonal_concrete_paving_AO.jpg": {
+      "size": 1448847,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hexagonal_concrete_paving/hexagonal_concrete_paving_ao_2k.jpg",
+      "md5": "a12131ee898144f239a1d4a44812bb40"
+    },
+    "hexagonal_concrete_paving_Rough.jpg": {
+      "size": 3476677,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hexagonal_concrete_paving/hexagonal_concrete_paving_rough_2k.jpg",
+      "md5": "9604b9b657bf776367917835aaf0dc78"
+    },
+    "hexagonal_concrete_paving_nor_gl.jpg": {
+      "size": 4020128,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hexagonal_concrete_paving/hexagonal_concrete_paving_nor_gl_2k.jpg",
+      "md5": "2a63cb57b5c65ca533b300d27481af33"
+    },
+    "hexagonal_concrete_paving_Displacement.jpg": {
+      "size": 1778248,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hexagonal_concrete_paving/hexagonal_concrete_paving_disp_2k.jpg",
+      "md5": "a469b147c5186ef5974c674b2123c3d6"
+    }
+  }
+}

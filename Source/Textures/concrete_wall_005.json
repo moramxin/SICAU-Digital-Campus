@@ -1,0 +1,40 @@
+{
+  "name": "Concrete Wall 005",
+  "page": "https://polyhaven.com/a/concrete_wall_005",
+  "authors": {
+    "Dario Barresi": "Processing",
+    "Dimitrios Savva": "Photography"
+  },
+  "dimensions": [
+    1149.999976158142,
+    1150.0000953674316
+  ],
+  "license": "CC0",
+  "files": {
+    "concrete_wall_005_Diffuse.jpg": {
+      "size": 2129710,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_diff_2k.jpg",
+      "md5": "aacfde5d53dec1618f4e1401c587709a"
+    },
+    "concrete_wall_005_AO.jpg": {
+      "size": 1752662,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_ao_2k.jpg",
+      "md5": "1158f7ce413f69126e6bf9c7c8b5b7f1"
+    },
+    "concrete_wall_005_Rough.jpg": {
+      "size": 1016713,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_rough_2k.jpg",
+      "md5": "16c7192d8fd822841b3e3263c5421f5d"
+    },
+    "concrete_wall_005_nor_gl.jpg": {
+      "size": 3081537,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_nor_gl_2k.jpg",
+      "md5": "6420e53a5e13933c60d0b677312682b5"
+    },
+    "concrete_wall_005_Displacement.jpg": {
+      "size": 503857,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_wall_005/concrete_wall_005_disp_2k.jpg",
+      "md5": "d64bfcf96949f805e3c665e22c6afc18"
+    }
+  }
+}

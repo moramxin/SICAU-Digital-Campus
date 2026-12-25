@@ -1,0 +1,40 @@
+{
+  "name": "Cracked Concrete Wall",
+  "page": "https://polyhaven.com/a/cracked_concrete_wall",
+  "authors": {
+    "Dimitrios Savva": "Photography, processing",
+    "Rico Cilliers": "Guidance"
+  },
+  "dimensions": [
+    1000,
+    1000
+  ],
+  "license": "CC0",
+  "files": {
+    "cracked_concrete_wall_Diffuse.jpg": {
+      "size": 4359623,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_wall/cracked_concrete_wall_diff_2k.jpg",
+      "md5": "a3ccca5dc9d12faefbe5351bc880fb76"
+    },
+    "cracked_concrete_wall_AO.jpg": {
+      "size": 2428959,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_wall/cracked_concrete_wall_ao_2k.jpg",
+      "md5": "348347c06fbe851475e84238fb8ceb65"
+    },
+    "cracked_concrete_wall_Rough.jpg": {
+      "size": 2534561,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_wall/cracked_concrete_wall_rough_2k.jpg",
+      "md5": "9ad1a559c765104dad1113d09fd77d4f"
+    },
+    "cracked_concrete_wall_nor_gl.jpg": {
+      "size": 3854036,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_wall/cracked_concrete_wall_nor_gl_2k.jpg",
+      "md5": "eb83c996dd4c9de8e70624e22bc94719"
+    },
+    "cracked_concrete_wall_Displacement.jpg": {
+      "size": 818197,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cracked_concrete_wall/cracked_concrete_wall_disp_2k.jpg",
+      "md5": "af66550ebcd12fb36243ee76828a9044"
+    }
+  }
+}

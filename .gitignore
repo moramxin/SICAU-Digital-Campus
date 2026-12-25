@@ -1,0 +1,41 @@
+# Local project copies and generated media
+*.blend
+*.blend[0-9]*
+*.blend@
+*.zip
+*.mov
+*.mp4
+*.wav
+*.exr
+*.hdr
+*.db
+*.log
+*.bak
+*.tmp
+# Only generated directories at these paths. Source/work/ contains source code.
+/work/
+/Audio/
+/QA/
+/Stills/
+/Details/
+/Gallery/
+/Compare/
+/CameraStudy/
+/cameraTest/
+/renders/
+/Final_1080p/work/
+/Final_1080p/QA/
+/Final_1080p/Audio/
+# Local configuration, credentials and caches
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.idea/
+.vscode/
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+desktop.ini

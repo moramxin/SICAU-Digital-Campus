@@ -1,0 +1,97 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>温江雾晨　/　建筑与园林图册</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f30;background:#f2f2e9;font-family:"Microsoft YaHei",sans-serif;font-size:14px;-webkit-font-smoothing:antialiased}
+.wrap{width:min(calc(100% - 7vw),1710px);margin:auto}header,.bar,.meta,.row,.foot,nav,.nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0 20px;border-bottom:1px solid #9daea6}a,button{color:inherit;text-decoration:none}button,select{font:inherit;cursor:pointer;border:0;background:none;padding:0}a:hover{color:#99613a}h1,h2,p{margin:0}
+h1,h2{font-family:"STZhongsong","SimSun",serif}h1{letter-spacing:.11em;font-size:31px}h2{font-size:25px;line-height:1.35;letter-spacing:.04em}small,.mono{color:#416761;font:12px Consolas,monospace;letter-spacing:.08em}
+header .row{gap:16px}.badge{width:40px;height:48px}.label{border-left:1px solid #b6c2b4;padding-left:16px;color:#56706e;line-height:1.9;font-size:13px;letter-spacing:.09em}.nav a{padding:8px 16px;border:1px solid #becbc2}
+.nav a:first-child{background:#145d54;color:white;border-color:#145d54}.nav a:first-child:hover{background:#194c48}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,23%);gap:2.5vw;align-items:stretch}
+.gallery{min-width:0}.bar{height:66px}.bar nav{gap:clamp(12px,1.6vw,32px)}.bar button{font-size:14px;padding:9px 0;color:#4b6865;border-bottom:2px solid transparent}.bar button[aria-pressed=true]{color:#10483e;border-color:#12675c;font-weight:bold}.bar button:hover{color:#9b5937}
+.scene{background:#dee1d5;display:block;aspect-ratio:16/9;position:relative;overflow:hidden}
+.scene img{width:100%;height:100%;object-fit:cover;display:block}
+.scene span{position:absolute;top:14px;left:14px;font:12px Consolas,monospace;padding:7px 12px;line-height:1.25;letter-spacing:.12em;color:white;background:#102724b0}
+.scene i{position:absolute;bottom:16px;right:16px;line-height:1.2;font-style:normal;color:white;background:#102724b0;font-size:12px;padding:9px 14px;backdrop-filter:blur(8px)}
+.meta{padding:15px 0 18px;min-height:89px}.meta p{color:#516562;line-height:1.5;margin-top:5px;font-size:13px}
+.arrows{display:flex;gap:8px}.arrows button{font-size:20px;border-radius:50%;height:42px;width:42px;border:1px solid #99aaa5}.arrows button:hover{background:#165b54;color:white}
+#rail{display:flex;gap:8px;overflow-x:auto;padding-bottom:5px;scrollbar-width:thin;scrollbar-color:#acbcb1 transparent;scroll-snap-type:x proximity}
+#rail button{flex:0 0 13%;min-width:90px;scroll-snap-align:start;padding:3px;border:1px solid transparent;opacity:.75}#rail button[aria-pressed=true]{opacity:1;border-color:#247061}#rail button:hover{opacity:1}
+#rail img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+aside{padding:24px 0 6px;min-height:0;display:flex;flex-direction:column}
+aside h3{font-size:15px;font-weight:bold;letter-spacing:.06em;margin:0}.map{margin:13px 0;flex:1;min-height:318px;position:relative;border-top:1px solid #cad1c7;border-bottom:1px solid #cad1c7;background:radial-gradient(#b7c6b85e .6px,transparent .85px);background-size:14px 14px}
+.map label{position:absolute;top:16px;left:6px;font-size:12px;color:#52736b}.map svg{position:absolute;width:100%;height:100%;inset:0;overflow:visible}
+.b{fill:#7eaaa1;cursor:pointer;stroke:#407d72;stroke-width:1.6}.b:hover,.b.active{fill:#cf7042;stroke:#9c482b}.b.active{stroke-width:3}
+.map .mark{pointer-events:none}.key{display:flex;gap:12px;font-size:11px;color:#57706b}.key i{display:inline-block;width:9px;height:9px;margin-right:6px;background:#7eaaa1}.key span+span i{background:#cf7042}
+#sel{width:100%;color:#133f3c;font-size:15px;font-weight:600;margin:9px 0;border-bottom:1px solid #adbbb0;padding:10px 0 12px}
+#inf{min-height:131px}#inf strong{font-size:20px;font-weight:500}#inf .nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+#inf .nums div{display:flex;flex-direction:column;gap:3px}#inf .nums b{font:21px Consolas;color:#144f47}#inf span{font-size:12px;color:#59736b}#inf p{line-height:1.65;color:#516562;font-size:12px;margin-top:12px}
+.foot{font-size:11px;color:#576f68;border-top:1px solid #b5bfb6;padding:14px 0 22px;margin-top:17px;line-height:1.6}
+@media(min-width:1550px){.wrap{max-width:1540px}}
+@media(max-width:980px){.label{display:none}main{gap:20px;grid-template-columns:minmax(0,1fr) 228px}.nav a{font-size:13px;padding:8px}.bar .mono{display:none}.bar nav{gap:14px}.map{min-height:250px}.arrows button{width:34px;height:34px}.meta h2{font-size:21px}}
+@media(max-width:780px){main{display:block}header{flex-wrap:wrap;gap:14px;padding:18px 0}.badge{width:28px;height:36px}header .row{gap:10px}h1{font-size:24px}.nav{gap:6px}.nav a{font-size:12px}.bar{height:54px}.bar nav{width:100%;gap:6px}.bar button{font-size:13px}#rail button{flex-basis:25%}.meta{padding:12px 0}.meta h2{font-size:20px}.meta p{font-size:12px}.map{min-height:410px}.foot{flex-wrap:wrap}#inf{min-height:90px}.scene span{top:9px;left:9px;font-size:10px}.scene i{right:9px;bottom:9px;font-size:10px}.arrows{gap:5px}}
+</style></head>
+<body><div class="wrap">
+<header><div class="row">
+<svg class="badge" stroke="#196a58" stroke-width="1.55" fill="none" viewBox="0 0 36 46"><path d="M4 44Q16 23 28 7M24 13Q22 4 32 2Q33 10 24 13M21 17Q13 11 19 5Q24 9 21 17M20 19Q27 12 34 16Q29 24 20 19M15 25Q6 18 11 12Q17 16 15 25M15 27Q24 20 30 25Q25 32 15 27M10 34Q0 28 5 21Q11 24 10 34M9 35Q17 30 25 34Q18 42 9 35"/></svg>
+<div><h1>温江雾晨</h1><small>WENJIANG 　/　 07</small></div><div class="label">四川农业大学成都校区<br>建筑与园林图册</div>
+</div><div class="nav" style="flex-wrap:wrap;justify-content:flex-start"><a href="SICAU_V07_Preview.mp4">▶　漫游 40s</a><a href="Roof_V07.mp4">▶　屋顶 6s</a><a href="Compare/index.html">同机位对照</a><a href="QA/楼栋明细.csv">楼栋明细 ↗</a></div></header>
+<main><section class="gallery">
+<div class="bar"><nav id="tabs"></nav><span class="mono" id="count"></span></div>
+<a id="open" class="scene" target="_blank"><img id="photo" alt=""><span id="code"></span><i>4K 原图　↗</i></a>
+<div class="meta"><div><h2 id="title"></h2><p id="caption"></p></div><div class="arrows"><button id="prev" aria-label="上一个画面">←</button><button id="next" aria-label="下一个画面">→</button></div></div>
+<div id="rail"></div></section>
+<aside><div class="row"><h3>楼栋索引</h3><small>54 SITES</small></div>
+<div class="map"><label>点击楼栋查看配置</label><svg id="map" viewBox="-468 -890 739 1290" aria-label="温江校区平面图"></svg></div>
+<div class="key"><span><i></i>建筑轮廓</span><span><i></i>当前选点</span></div>
+<select id="sel" aria-label="选择楼栋"></select><div id="inf"></div></aside></main>
+<div class="foot"><span>建筑外观与环境设计示意。设备数量取自本版模型，位置与安装方式未经实地测绘。</span><a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors　/　ODbL 1.0</a></div>
+</div><script>
+const {info,shapes,pics}=@@DATA@@, $=s=>document.getElementById(s),map=$('map'),sel=$('sel');
+const sn=(tag,attrs,p=map)=>{let o=document.createElementNS('http://www.w3.org/2000/svg',tag);for(let [k,v] of Object.entries(attrs))o.setAttribute(k,v);p.append(o);return o};
+let focusId=null,group='全部',selection=pics,idx=0;
+let blocks={};
+for(const type of ['boundary','surface','road','building']){
+ for(const [id,kind,xy] of shapes)if(type===kind){
+ let node=sn(type==='road'?'polyline':'polygon',{points:xy.map(p=>p.join(',')).join(' '),...({boundary:{stroke:'#225f57','stroke-width':5,fill:'#f8f8f1'},surface:{fill:id==='FIELD'?'#abc4a3':id==='POOL_AREA'?'#98c7cf':'#dbe3cf'},road:{stroke:'#c9d4cb','stroke-width':6,fill:'none'},building:{class:'b'}}[type])});
+ if(type==='building'){blocks[id]=node;node.setAttribute('data-index',id);sn('title',{},node).textContent=info[id][0]+'　'+id;node.onclick=()=>locate(id)}
+ }}
+sn('path',{d:'M155 -750L174 -805L193 -750L174 -764Z',fill:'#1c534d'});sn('text',{x:174,y:-818,fill:'#1c534d','font-size':38,'text-anchor':'middle'}).textContent='N';
+const mark=sn('g',{class:'mark'});sn('circle',{r:36,fill:'#cf704225',stroke:'#cb633f','stroke-width':3},mark);sn('circle',{r:15,fill:'#cb633f',stroke:'white','stroke-width':5},mark);
+sel.add(new Option('按楼栋查找…',''));
+for(const k of Object.keys(info))sel.add(new Option(info[k][0]+(k.startsWith('W1')?' · '+k.slice(-4):''),k));
+sel.onchange=e=>{if(sel.value)locate(sel.value);else side(null)};
+function side(id){
+ for(const key in blocks)blocks[key].classList.toggle('active',key===id);mark.style.display=Array.isArray(id)?'inline':'none';
+ if(Array.isArray(id))mark.setAttribute('transform','translate('+id[0]+','+(-id[1])+')');
+ let d=info[id];sel.value=d?id:'';
+ let a=d?[[d[1],'建筑层数'],[d[3]+3*d[4],'空调外机'],[d[8]+d[9]+d[10],'塔架与接收碟'],[d[11]+d[12],'储水组'],[d[13],'增压泵房'],[d[14]+d[7],'配电组']]:[[54,'建筑对象'],[53,'设备屋面楼栋'],[4,'格构塔'],[47,'储水组'],[33,'增压泵房'],[3,'口袋公园']];
+ let p=d?('参考高度 '+d[2]+' m　·　'+id+'<br>冷凝立管 '+d[5]+' 组　/　排水 '+d[6]+' 组'):'选择地图上的建筑，可查看该楼的模型配置。每组屋面三联机按三台计入外机数量。';
+ $('inf').innerHTML='<div class="nums">'+a.map(([v,k])=>'<div><b>'+v+'</b><span>'+k+'</span></div>').join('')+'</div><p>'+p+'</p>'
+}
+function locate(key){
+ let i=pics.findIndex(d=>d[1]===key);
+ activate('全部',i<0?pics.findIndex(d=>d[0]==='S79'):i);
+ if(i<0){side(key);$('caption').textContent='已在右侧标出'+info[key][0]+'。左图为校区全景。'}
+}
+function show(i){
+ idx=(i+selection.length)%selection.length;let [code,key,tag,title,caption,url]=selection[idx];side(key);
+ $('photo').src='Gallery/'+code+'.jpg';$('photo').alt=$('title').textContent=title;$('caption').textContent=caption;$('open').href=url;
+ $('code').textContent=code.startsWith('D')?'DETAIL  /  '+code.slice(1):'FRAME  /  '+code.slice(1).padStart(4,'0');
+ $('count').textContent=String(idx+1).padStart(2,'0')+'  /  '+String(selection.length).padStart(2,'0');
+ const rail=$('rail');[...rail.children].forEach((el,j)=>el.setAttribute('aria-pressed',j===idx));
+ const active=rail.children[idx];rail.scrollLeft=active.offsetLeft-rail.offsetLeft-(rail.clientWidth-active.clientWidth)/2;
+}
+function activate(label,i=0){
+ group=label;selection=pics.filter(d=>label==='全部'||d[2]===label);
+ [...$('tabs').children].forEach(el=>el.setAttribute('aria-pressed',el.textContent===label));
+ $('rail').replaceChildren();
+ selection.forEach(([code,key,tag,name],j)=>{let b=document.createElement('button');b.title=name;b.onclick=()=>show(j);let im=new Image();im.src='Gallery/'+code+'.jpg';im.alt=name;im.loading='lazy';b.append(im);$('rail').append(b)});
+ show(i)
+}
+for(let g of ['全部','屋面','立面','连廊','游园','慢行','全景']){let b=document.createElement('button');b.textContent=g;b.onclick=()=>activate(g);$('tabs').append(b)}
+$('prev').onclick=()=>show(idx-1);$('next').onclick=()=>show(idx+1);
+document.addEventListener('keydown',e=>{if(e.target===sel)return;if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1)});
+activate('全部')
+</script></body></html>

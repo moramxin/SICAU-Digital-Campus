@@ -1,0 +1,39 @@
+{
+  "name": "Concrete Pavers 02",
+  "page": "https://polyhaven.com/a/concrete_pavers_02",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "dimensions": [
+    2000,
+    2000
+  ],
+  "license": "CC0",
+  "files": {
+    "concrete_pavers_02_Diffuse.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_diff_2k.jpg",
+      "md5": "6d09ccc09effb4ca561bb37324c49b15",
+      "size": 3187581
+    },
+    "concrete_pavers_02_AO.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_ao_2k.jpg",
+      "md5": "c13fe8a76d12c3f9f8e8954f45060e48",
+      "size": 1696865
+    },
+    "concrete_pavers_02_Rough.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_rough_2k.jpg",
+      "md5": "b6e06cf8e86192d189c2b320b234640e",
+      "size": 1639441
+    },
+    "concrete_pavers_02_nor_gl.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_nor_gl_2k.jpg",
+      "md5": "a6f2eb3ed2b606481a643e2c8f3bfb0c",
+      "size": 3353779
+    },
+    "concrete_pavers_02_Displacement.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavers_02/concrete_pavers_02_disp_2k.jpg",
+      "md5": "c41b4999310f70e09a54fe72f916221e",
+      "size": 1088600
+    }
+  }
+}

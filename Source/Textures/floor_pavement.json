@@ -1,0 +1,40 @@
+{
+  "name": "Floor Pavement",
+  "page": "https://polyhaven.com/a/floor_pavement",
+  "authors": {
+    "Dario Barresi": "processing",
+    "Charlotte Baglioni": "photography"
+  },
+  "dimensions": [
+    2000,
+    2000
+  ],
+  "license": "CC0",
+  "files": {
+    "floor_pavement_Diffuse.jpg": {
+      "size": 2704244,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_pavement/floor_pavement_diff_2k.jpg",
+      "md5": "32a07a98365daca440b1fe933443b9da"
+    },
+    "floor_pavement_AO.jpg": {
+      "size": 2173547,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_pavement/floor_pavement_ao_2k.jpg",
+      "md5": "b4427dcf898d203d32083bcd581527a0"
+    },
+    "floor_pavement_Rough.jpg": {
+      "size": 1125260,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_pavement/floor_pavement_rough_2k.jpg",
+      "md5": "8b9dca63757f8f198b4615994f7147eb"
+    },
+    "floor_pavement_nor_gl.jpg": {
+      "size": 2728464,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_pavement/floor_pavement_nor_gl_2k.jpg",
+      "md5": "f73c5f9ca22933ea687b0c7cd4cf6204"
+    },
+    "floor_pavement_Displacement.jpg": {
+      "size": 696900,
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_pavement/floor_pavement_disp_2k.jpg",
+      "md5": "e8ab8646b2964265af21eecc6be80039"
+    }
+  }
+}

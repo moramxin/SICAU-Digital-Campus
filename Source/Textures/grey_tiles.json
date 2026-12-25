@@ -1,0 +1,39 @@
+{
+  "name": "Grey Tiles",
+  "page": "https://polyhaven.com/a/grey_tiles",
+  "authors": {
+    "Amal Kumar": "All"
+  },
+  "dimensions": [
+    2200.000047683716,
+    2200.000047683716
+  ],
+  "license": "CC0",
+  "files": {
+    "grey_tiles_Diffuse.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_tiles/grey_tiles_diff_2k.jpg",
+      "md5": "41aa207728df02f40c3c32e7d8854a67",
+      "size": 2156903
+    },
+    "grey_tiles_AO.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_tiles/grey_tiles_ao_2k.jpg",
+      "md5": "1d89dad1214d6ec56340d32e34ae5924",
+      "size": 238412
+    },
+    "grey_tiles_Rough.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_tiles/grey_tiles_rough_2k.jpg",
+      "md5": "7dfdca8392cb4a632722a98b8193da71",
+      "size": 1908363
+    },
+    "grey_tiles_nor_gl.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_tiles/grey_tiles_nor_gl_2k.jpg",
+      "md5": "6fd20fdddccf7816661fa5c8160c238a",
+      "size": 1527309
+    },
+    "grey_tiles_Displacement.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_tiles/grey_tiles_disp_2k.jpg",
+      "md5": "14ddb975938d7691d91c33811224e807",
+      "size": 547910
+    }
+  }
+}
